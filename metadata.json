@@ -1,0 +1,6 @@
+{
+  "name": "HAYYE",
+  "description": "Saúde integrativa, suplementos, indicações com comissão direta, acompanhamento e conteúdos.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
